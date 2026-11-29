@@ -1,7 +1,7 @@
 Welcome to the FEDViz wiki!
 # Getting started 
 
-[FEDViz](https://kravitzlab.github.io/FEDViz/) is a free, browser-based tool for analyzing FED behavioral data, including FR1, PR1, and two-armed bandit tasks. It is based on [FED3VIZ](https://github.com/earnestt1234/FED3_Viz) created by Tom Earnest. **There's nothing to install, and your data stays in your browser.**
+FEDViz is a free browser-based tool for analyzing FED behavioral data, including FR1, PR1, and two-armed bandit tasks. It is based on [FED3VIZ](https://github.com/earnestt1234/FED3_Viz) created by Tom Earnest. **There's nothing to install, and your data stays in your browser.**
 
 **[Launch FEDViz](https://kravitzlab.github.io/FEDViz/)**
 
