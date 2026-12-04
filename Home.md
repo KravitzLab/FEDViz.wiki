@@ -2,7 +2,8 @@
 # FEDViz User Guide
 FEDViz is a free, open-source, browser-based tool for analyzing FED and BEAM recordings, including FR1, PR1, two-armed bandit, free feeding, and activity data. It was inspired by [FED3VIZ](https://github.com/earnestt1234/FED3_Viz), created by Tom Earnest.
 **There's nothing to install, and your experimental data stay in your browser.**
-**[Launch FEDViz](https://kravitzlab.github.io/FEDViz/)**
+
+[![Launch FEDViz](https://img.shields.io/badge/Launch%20FEDViz-3478c5?style=for-the-badge)](https://kravitzlab.github.io/FEDViz/)
 
 ## 1. Load data
 Drag and drop CSV files, ZIP files, or folders containing your recordings. FEDViz automatically identifies recording types.
